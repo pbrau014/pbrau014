@@ -1,3 +1,4 @@
+[Patrick_James_Brault_Portfolio_Complete.pdf](https://github.com/user-attachments/files/36271489/Patrick_James_Brault_Portfolio_Complete.pdf)
 # Patrick James (PJ) Brault
 
 **Software development, industrial systems, and quantitative modeling**  
