@@ -1,6 +1,8 @@
 [Patrick_James_Brault_Portfolio_Complete.pdf](https://github.com/user-attachments/files/36271489/Patrick_James_Brault_Portfolio_Complete.pdf)
 # Patrick James (PJ) Brault
 
+https://discord.gg/n8uye3c4BA
+
 **Software development, industrial systems, and quantitative modeling**  
 Chicago, Illinois · [LinkedIn](https://www.linkedin.com/in/patrickjbrault)
 
